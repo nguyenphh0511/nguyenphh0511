@@ -4,9 +4,6 @@ Final-year Information Assurance student at FPT University, Ho Chi Minh City.
 I work on the offensive side of security: web applications, Active Directory,
 and lately the ways an LLM agent can be steered by the text it reads.
 
-**Now:** cybersecurity intern at the Cyber Security Lab, FPT QACI
-(Nov 2026 – Feb 2027).
-
 ### Highlights
 
 | | |
